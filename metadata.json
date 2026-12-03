@@ -1,0 +1,6 @@
+{
+  "name": "Capital.com MT5 Quant Workstation",
+  "description": "Production-ready Python 3.12 multi-window Tkinter forex and CFD trading bot workstation for Capital.com MetaTrader 5 with LightGBM Triple Barrier prediction, economic news filtering, and ATR trailing stops.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
